@@ -1,3 +1,4 @@
 {
-    "MODULE.hello": "hello"
+  "IHEARDEADPEOPLE.SettingEnabledName": "I Hear Dead People — Enabled",
+  "IHEARDEADPEOPLE.SettingEnabledHint": "When enabled, every whispered chat message also includes all GM users as recipients."
 }
